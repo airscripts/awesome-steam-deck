@@ -164,6 +164,7 @@ Choose what you find more suitable for you:
 - [LocalSend](https://github.com/localsend/localsend) - Open source app to share files between devices over your local network.
 - [Steam Link](https://store.steampowered.com/app/353380/Steam_Link/) - Extend your Steam gaming experience to more devices.
 - [Greenlight](https://github.com/unknownskl/greenlight) - An open source client for streaming Xbox Cloud and Xbox Home.
+- [xenonstream](https://github.com/oscarlosu-lab/xenonstream) - Lightweight open-source client for Xbox Remote Play and Xbox Cloud Gaming (xCloud).
 - [Moonlight](https://github.com/moonlight-stream/moonlight-qt) - Stream games from PC with NVIDIA GPU.
 - [Sunshine](https://github.com/LizardByte/Sunshine) - Self-hosted game stream host (pairs with Moonlight).
 - [Parsec](https://parsec.app/) - Low-latency game streaming and co-op gaming.
