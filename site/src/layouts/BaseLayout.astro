@@ -3,7 +3,6 @@ import "@/styles/global.css";
 
 interface Props {
   title?: string;
-  noindex?: boolean;
   canonical?: string;
   description?: string;
 }
@@ -12,7 +11,6 @@ const {
   title = "Awesome Steam Deck",
   description = "A searchable catalog of software, hardware, guides, and community resources for Steam Deck.",
   canonical = Astro.url.href,
-  noindex = false,
 } = Astro.props;
 
 const socialImage = new URL("/social-card.svg", Astro.site ?? Astro.url).href;
@@ -25,7 +23,6 @@ const socialImage = new URL("/social-card.svg", Astro.site ?? Astro.url).href;
     <meta name="viewport" content="width=device-width" />
     <meta name="theme-color" content="#0b1017" />
     <meta name="description" content={description} />
-    {noindex && <meta name="robots" content="noindex, nofollow" />}
     <link rel="canonical" href={canonical} />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <meta property="og:type" content="website" />

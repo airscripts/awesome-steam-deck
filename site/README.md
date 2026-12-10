@@ -105,8 +105,8 @@ Cloudflare Pages.
 
 The site is served by Cloudflare Pages at <https://asd.airscript.it>. The Deploy
 workflow publishes the `dist` from the Build workflow once the tests pass, on
-pushes to `main` only; pull requests are verified, built and tested but not
-deployed. Response headers live in [`public/_headers`](public/_headers).
+pushes to `main` or a manual run on `main`; pull requests are verified, built
+and tested but not deployed. Response headers live in [`public/_headers`](public/_headers).
 
 `PUBLIC_SITE_URL` sets the canonical production origin and sitemap host, and
 defaults to `https://asd.airscript.it`.

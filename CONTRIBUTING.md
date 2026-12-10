@@ -1,6 +1,6 @@
 # Contributing
 
-Contributions arrive as issues. To suggest a resource or a change, [open an issue](https://github.com/airscripts/awesome-steam-deck/issues/new/choose) and follow the [Code of Conduct](https://github.com/Airscripts/awesome-steam-deck/blob/main/CODE_OF_CONDUCT.md). Pull requests are open to maintainers only, who make the change once a suggestion is accepted.
+Contributions arrive as issues. To suggest a resource or a change, [open an issue](https://github.com/airscripts/awesome-steam-deck/issues/new/choose) and follow the [Code of Conduct](https://github.com/airscripts/awesome-steam-deck/blob/main/CODE_OF_CONDUCT.md). Pull requests are open to maintainers only, who make the change once a suggestion is accepted.
 
 ## Curation Criteria
 
