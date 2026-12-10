@@ -44,11 +44,9 @@ jobs:
         env:
           ASTRO_TELEMETRY_DISABLED: "1"
 
-          # Only the build from main may be indexed; previews carry noindex.
-          PUBLIC_SITE_PREVIEW: ${{ github.ref_name != 'main' }}
-
-      # The deploy job publishes exactly what was built here.
-      - uses: actions/upload-artifact@v7
+      # The deploy job publishes exactly what was built here; pull requests are not deployed.
+      - if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        uses: actions/upload-artifact@v7
         name: Upload Static Site
 
         with:

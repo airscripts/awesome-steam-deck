@@ -9,7 +9,7 @@
 
 [Steam Deck](https://en.wikipedia.org/wiki/Steam_Deck) is a handheld gaming computer made by Valve.
 
-Contributions and suggestions about how to improve this project are welcome!  
+Contributions and suggestions about how to improve this project are welcome as issues!  
 Please follow [our contribution guidelines](https://github.com/airscripts/awesome-steam-deck/blob/main/CONTRIBUTING.md).
 
 If you want to support my work you can do it following me, leaving a star, sharing my projects or also donating at the links below.  

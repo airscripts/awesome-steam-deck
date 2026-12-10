@@ -104,14 +104,12 @@ Cloudflare Pages.
 ## Deployment
 
 The site is served by Cloudflare Pages at <https://asd.airscript.it>. The Deploy
-workflow publishes the `dist` from the Build workflow once the tests pass:
-pushes to `main` go to production, and each pull request from this repository
-gets a preview address. Response headers live in
-[`public/_headers`](public/_headers).
+workflow publishes the `dist` from the Build workflow once the tests pass, on
+pushes to `main` only; pull requests are verified, built and tested but not
+deployed. Response headers live in [`public/_headers`](public/_headers).
 
 `PUBLIC_SITE_URL` sets the canonical production origin and sitemap host, and
-defaults to `https://asd.airscript.it`. CI sets `PUBLIC_SITE_PREVIEW=true` for
-every build outside `main`, which adds `noindex` metadata to previews.
+defaults to `https://asd.airscript.it`.
 
 To deploy a fork, create a Cloudflare Pages project named `asd` and add
 `CLOUDFLARE_API_TOKEN` (a token with the account's Cloudflare Pages Edit

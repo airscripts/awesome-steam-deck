@@ -49,11 +49,11 @@ jobs:
     needs: build
     uses: ./.github/workflows/test.yml
 
-  # Forks get no secrets, so only branches of this repository publish.
+  # Only main is published; pull requests are checked but get no preview deployment.
   deploy:
     name: Deploy
     needs: [build, test]
-    if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
     uses: ./.github/workflows/deploy.yml
 
     secrets:

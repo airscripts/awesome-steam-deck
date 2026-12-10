@@ -1,6 +1,6 @@
 # Contributing
 
-When contributing to this repository, please first discuss the change you wish to make via issue, email, or any other method with the owners of this repository, ensuring you follow the [Code of Conduct](https://github.com/Airscripts/awesome-steam-deck/blob/main/CODE_OF_CONDUCT.md).
+Contributions arrive as issues. To suggest a resource or a change, [open an issue](https://github.com/airscripts/awesome-steam-deck/issues/new/choose) and follow the [Code of Conduct](https://github.com/Airscripts/awesome-steam-deck/blob/main/CODE_OF_CONDUCT.md). Pull requests are open to maintainers only, who make the change once a suggestion is accepted.
 
 ## Curation Criteria
 
@@ -8,7 +8,7 @@ Awesome Steam Deck is a curated list. Relevance to Steam Deck alone does not gua
 
 Preference is given to resources that are authoritative, original, established, actively maintained, or uniquely useful to Steam Deck users. A submission should add clear value beyond what is already present in the list.
 
-Commercial, editorial, or affiliate-supported resources are not automatically excluded, but they are evaluated using the same criteria. If you are affiliated with a submitted website, product, project, or service, please disclose that relationship and any relevant monetization in the issue or pull request.
+Commercial, editorial, or affiliate-supported resources are not automatically excluded, but they are evaluated using the same criteria. If you are affiliated with a submitted website, product, project, or service, please disclose that relationship and any relevant monetization in the issue.
 
 Single-purpose buying guides, promotional pages, or resources created primarily for exposure or backlinks may be declined when they do not provide enough original or distinctive value.
 
