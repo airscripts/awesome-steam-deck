@@ -52,7 +52,7 @@ const iconFor = (category: string) => {
   </a>
   <header class="site-header">
     <div class="shell header-inner">
-      <a class="brand" href="/" aria-label="Awesome Steam Deck home">
+      <a class="brand" href="/">
         <img src={logoUrl} width="42" height="42" alt="" aria-hidden="true" />
 
         <span class="brand-copy">
@@ -128,7 +128,6 @@ const iconFor = (category: string) => {
           href="https://github.com/airscripts/awesome-steam-deck"
           target="_blank"
           rel="noopener noreferrer"
-          aria-label={`View Awesome Steam Deck on GitHub${stars === null ? "" : ` · ${stars} stars`}`}
         >
           <i data-lucide="git-fork" aria-hidden="true"></i>
           <span>GitHub</span>
@@ -136,6 +135,9 @@ const iconFor = (category: string) => {
             <span class="github-stars" aria-hidden="true">
               {stars.toLocaleString("en-US")} ★
             </span>
+          )}
+          {stars !== null && (
+            <span class="sr-only"> {stars.toLocaleString("en-US")} stars</span>
           )}
           <span class="new-tab-text"> (opens in a new tab)</span>
         </a>
@@ -447,7 +449,6 @@ const iconFor = (category: string) => {
           href="https://github.com/airscripts/awesome-steam-deck/blob/main/CONTRIBUTING.md"
           target="_blank"
           rel="noopener noreferrer"
-          aria-label="Contribution guidelines"
         >
           Contribute
         </a>

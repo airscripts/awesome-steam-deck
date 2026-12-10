@@ -1174,8 +1174,14 @@ html.dialog-open body {
     display: none;
   }
 
-  .github-button > span:not(.github-stars):not(.new-tab-text) {
-    display: none;
+  /* Hidden from view only: the word still names the link for assistive technology. */
+  .github-button > span:not(.github-stars):not(.new-tab-text):not(.sr-only) {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
   }
 
   .resource-grid {
