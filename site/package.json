@@ -37,11 +37,11 @@
     "@axe-core/playwright": "4.14.1",
     "@astrojs/check": "0.9.12",
     "@playwright/test": "1.65.2",
-    "@tailwindcss/vite": "4.3.3",
+    "@tailwindcss/vite": "4.3.5",
     "@types/mdast": "4.0.4",
     "prettier": "3.10.2",
     "prettier-plugin-astro": "1.1.2",
-    "tailwindcss": "4.3.3",
+    "tailwindcss": "4.3.5",
     "typescript": "6.0.3",
     "vite": "8.4.2",
     "vitest": "5.1.2"
