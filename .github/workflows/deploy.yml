@@ -1,0 +1,58 @@
+name: Deploy
+
+on:
+  workflow_call:
+    secrets:
+      CLOUDFLARE_API_TOKEN:
+        required: true
+
+      CLOUDFLARE_ACCOUNT_ID:
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  pages:
+    name: Pages
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    permissions:
+      contents: read
+      deployments: write
+
+    steps:
+      - uses: actions/download-artifact@v8
+        name: Download Static Site
+
+        with:
+          name: site
+          path: dist
+
+      # The branch name lands on the Wrangler command line, so only plain ref characters pass.
+      - id: branch
+        env:
+          BRANCH: ${{ github.head_ref || github.ref_name }}
+
+        run: |
+          set -euo pipefail
+
+          if [[ ! "$BRANCH" =~ ^[A-Za-z0-9._/-]+$ ]]; then
+            echo "unsupported branch name" >&2
+            exit 1
+          fi
+
+          echo "name=$BRANCH" >> "$GITHUB_OUTPUT"
+
+        name: Check Branch Name
+
+      # Pushes to main go live; any other branch gets its own preview address.
+      - uses: cloudflare/wrangler-action@v4
+        name: Publish To Cloudflare Pages
+
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          gitHubToken: ${{ github.token }}
+          command: pages deploy dist --project-name=asd --branch=${{ steps.branch.outputs.name }}

@@ -43,3 +43,16 @@ jobs:
 
         env:
           ASTRO_TELEMETRY_DISABLED: "1"
+
+          # Only the build from main may be indexed; previews carry noindex.
+          PUBLIC_SITE_PREVIEW: ${{ github.ref_name != 'main' }}
+
+      # The deploy job publishes exactly what was built here.
+      - uses: actions/upload-artifact@v7
+        name: Upload Static Site
+
+        with:
+          name: site
+          path: site/dist
+          retention-days: 7
+          if-no-files-found: error

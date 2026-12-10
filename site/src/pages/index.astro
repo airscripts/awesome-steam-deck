@@ -7,7 +7,7 @@ import logoUrl from "../../../assets/images/steam-deck-logo.svg?url";
 const catalog = loadCatalog();
 const stars = await getGithubStars();
 const year = new Date().getFullYear();
-const isPreview = import.meta.env.VERCEL_ENV === "preview";
+const isPreview = import.meta.env.PUBLIC_SITE_PREVIEW === "true";
 
 const categories = catalog.categories.map(({ resources, ...category }) => ({
   ...category,
