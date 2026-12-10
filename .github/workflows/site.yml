@@ -12,6 +12,7 @@ on:
       - ".github/workflows/site.yml"
       - ".github/workflows/verify.yml"
       - ".github/workflows/build.yml"
+      - ".github/workflows/deploy.yml"
       - ".github/workflows/test.yml"
 
   pull_request:
@@ -23,6 +24,7 @@ on:
       - ".github/workflows/site.yml"
       - ".github/workflows/verify.yml"
       - ".github/workflows/build.yml"
+      - ".github/workflows/deploy.yml"
       - ".github/workflows/test.yml"
 
 permissions:
@@ -46,3 +48,20 @@ jobs:
     name: Test
     needs: build
     uses: ./.github/workflows/test.yml
+
+  # Only main is published; pull requests are checked but get no preview deployment.
+  deploy:
+    name: Deploy
+    needs: [build, test]
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    uses: ./.github/workflows/deploy.yml
+
+    secrets:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+
+    # A called workflow cannot raise what its caller grants, and the workflow default is
+    # read-only; the deployment status on each commit needs write.
+    permissions:
+      contents: read
+      deployments: write

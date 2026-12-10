@@ -6,8 +6,7 @@ import { defineConfig } from "astro/config";
 const repoRoot = fileURLToPath(new URL("../", import.meta.url));
 const readmePath = fileURLToPath(new URL("../README.md", import.meta.url));
 
-const siteUrl =
-  process.env.PUBLIC_SITE_URL || "https://awesome-steam-deck.vercel.app";
+const siteUrl = process.env.PUBLIC_SITE_URL || "https://asd.airscript.it";
 
 const readmeReloadPlugin = {
   name: "readme-reload",

@@ -98,21 +98,24 @@ pnpm --dir site test:e2e
 | `pnpm --dir site test:e2e`     | Search, external links, dialog focus, and serious accessibility violations |
 
 The Site GitHub Actions workflow runs those gates sequentially as Verify, Build,
-and Test on changes to the README or this package. Deployment is handled by
-Vercel, not GitHub Actions.
+and Test on changes to the README or this package, then deploys the build to
+Cloudflare Pages.
 
 ## Deployment
 
-Configure the Vercel project root as `site/` and allow the build to read parent
-source files so it can parse the root README. [`vercel.json`](vercel.json) uses
-a frozen pnpm install and emits `dist`. The repository-level fallback config
-supports deployments that are configured from the repository root instead.
+The site is served by Cloudflare Pages at <https://asd.airscript.it>. The Deploy
+workflow publishes the `dist` from the Build workflow once the tests pass, on
+pushes to `main` or a manual run on `main`; pull requests are verified, built
+and tested but not deployed. Response headers live in [`public/_headers`](public/_headers).
 
-`PUBLIC_SITE_URL` sets the canonical production origin and sitemap host. Vercel
-preview deployments receive `noindex` metadata through `VERCEL_ENV=preview`.
+`PUBLIC_SITE_URL` sets the canonical production origin and sitemap host, and
+defaults to `https://asd.airscript.it`.
 
-The default production origin is
-[awesome-steam-deck.vercel.app](https://awesome-steam-deck.vercel.app/).
+To deploy a fork, create a Cloudflare Pages project named `asd` and add
+`CLOUDFLARE_API_TOKEN` (a token with the account's Cloudflare Pages Edit
+permission) and `CLOUDFLARE_ACCOUNT_ID` as repository secrets. Change the
+default origin in [`astro.config.mjs`](astro.config.mjs) as well, since CI
+builds with it.
 
 ## Security
 
