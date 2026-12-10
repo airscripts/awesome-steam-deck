@@ -115,7 +115,9 @@ every build outside `main`, which adds `noindex` metadata to previews.
 
 To deploy a fork, create a Cloudflare Pages project named `asd` and add
 `CLOUDFLARE_API_TOKEN` (a token with the account's Cloudflare Pages Edit
-permission) and `CLOUDFLARE_ACCOUNT_ID` as repository secrets.
+permission) and `CLOUDFLARE_ACCOUNT_ID` as repository secrets. Change the
+default origin in [`astro.config.mjs`](astro.config.mjs) as well, since CI
+builds with it.
 
 ## Security
 
