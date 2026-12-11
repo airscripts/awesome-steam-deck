@@ -22,8 +22,8 @@
   "dependencies": {
     "@fontsource-variable/inter": "5.3.1",
     "@fontsource-variable/space-grotesk": "5.3.1",
-    "astro": "7.4.14",
-    "@astrojs/sitemap": "3.7.7",
+    "astro": "7.5.1",
+    "@astrojs/sitemap": "3.7.8",
     "fuse.js": "7.5.0",
     "lucide": "1.89.0",
     "mdast-util-to-string": "4.0.0",
