@@ -201,8 +201,8 @@ importers:
         specifier: 7.5.0
         version: 7.5.0
       lucide:
-        specifier: 1.89.0
-        version: 1.89.0
+        specifier: 1.91.0
+        version: 1.91.0
       mdast-util-to-string:
         specifier: 4.0.0
         version: 4.0.0
@@ -1586,8 +1586,8 @@ packages:
     resolution: {integrity: sha512-B8nJCTi8JuSaDBg0tBdnImV6j5O2CXaqKfdj24ZTCFbyivN8KZ2Z+RL3aHjwJAfLutD9cNnObG4SIgW4gMufiw==}
     engines: {node: 20 || >=22}
 
-  lucide@1.89.0:
-    resolution: {integrity: sha512-FfmPs2o8+2Rhl3kYxrr8MPL6kyi/73J7Gz94QU4NSG0axhajZPPsBoAUVSNRjBfvBGMEONe0U7YqrmKZVljPTQ==}
+  lucide@1.91.0:
+    resolution: {integrity: sha512-vcZX8qHr3ppmi33Nq7ut+YGtsaFhq2fjMldrOkgpfyt5UAU8v/oqcnCWe4z92y9epDa66DiIHwtt/bJ6OfBNxQ==}
 
   magic-string@1.4.5:
     resolution: {integrity: sha512-oLLC2+YvQUfAa+vxoufE/yc1icb87M9iXIRqAoR/2EhE/8cb3SF/+Gi0c2By1B+5Vz2e2vQtUvHiu1+63Znh+w==}
@@ -3611,7 +3611,7 @@ snapshots:
 
   lru-cache@11.5.4: {}
 
-  lucide@1.89.0: {}
+  lucide@1.91.0: {}
 
   magic-string@1.4.5:
     dependencies:
