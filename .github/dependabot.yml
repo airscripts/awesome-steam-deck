@@ -1,0 +1,29 @@
+# Minor and patch updates arrive as one weekly pull request per group, so a single run reviews
+# them; a major update gets its own pull request and cannot hold the others back.
+version: 2
+
+updates:
+  - package-ecosystem: npm
+    directory: /site
+
+    schedule:
+      interval: weekly
+
+    groups:
+      site:
+        update-types: [minor, patch]
+
+    # astro check does not support TypeScript 7 yet.
+    ignore:
+      - dependency-name: typescript
+        versions: [">=7"]
+
+  - package-ecosystem: github-actions
+    directory: /
+
+    schedule:
+      interval: weekly
+
+    groups:
+      actions:
+        update-types: [minor, patch]
